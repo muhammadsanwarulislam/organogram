@@ -21,8 +21,6 @@ logs
 .idea
 
 # Local env files
-.env
-.env.*
 !.env.example
 
 
@@ -40,9 +38,8 @@ Thumbs.db
 **/.env.local
 **/package-lock.json
 **/yarn.lock
-**/.vscode/
 
 # === Editor/IDE ===
-**/.vscode/
 **/.history/
 **/*.code-workspace
+config.bat
